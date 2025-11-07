@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .sixth , .seventhth, .eighth {
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+      padding-top:0px;
+      padding-bottom:20px;
+      padding-left:0px;
+      padding-right:0px;
+      width:200px;
+      border-radius:6px;
+      margin-top:30px;
+      margin-left:15px;
+    }
+      .f9 {
+      height:200px;
+      border:none;
+      margin-bottom:0;
+      
+    }
+      .f9-i {
+      background-color: rgb(6, 10, 251);
+      color:white;
+      border:none;
+      padding: 8px 16px;
+      border-radius:0px;
+      font-size:16px;
+      cursor:pointer;
+      font-weight:medium;
+      margin-top:-6px;
+      margin-left:8px;
+      margin-bottom:2px;
+      height: 40px;
+      width: 150px;
+    }
+
+    .image {
+      width:600px;
+      height:240px;
+    }
+
+    .info {
+      height: 100px;
+    }
+
+    .name{
+      height: 30px;
+      margin-top:2px;
+      padding-top:2px;
+    }
+
+    .small-grid {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      height:50px;
+      margin-top:-10px;
+
+    }
+
+    .profile-pic {
+      object-fit:cover;
+      height: 50px;
+      width:50px;
+      border-color:black;
+      padding:8px 16px;
+      margin-top:10px;
+      margin-left:8px;
+      margin-bottom:2px;
+
+    }
+
+    .pic {
+      border-radius: 25px;
+      height: 40px;
+      width:40px;
+      margin-right: 15px;
+      object-fit:contain;
+      vertical-align:middle;
+      margin-top:-10px;
+      margin-left:8px;
+      margin-bottom:2px;
+    }
+
+    .frd-stat {
+      color:rgb(121, 121, 121);
+      vertical-align:middle;
+      padding-left:0px;
+      margin: 2px 4px;
+    }
+  </style>
+</head>
+<body>
+  <div style="
+    display: grid;
+    grid-template-columns:200px 75px;">
+
+    <div style="background-color:lightblue;">200px</div>
+    <div style="background-color:lightpink;">75px</div>
+  </div>
+  
+
+  <div style="
+    display: grid;
+    grid-template-columns:50px 1fr 75px;
+    margin-top:30px;">
+
+    <div style="background-color:lightblue;">col1</div>
+    <div style="background-color:lightpink;">col2</div>
+    <div style="background-color:lightblue;">col3</div>
+  </div>
+  
+
+    <div style="
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    margin-top:30px;
+    row-gap: 10px;
+    column-gap:20px;">
+
+    <div style="background-color:lightblue;">col1</div>
+    <div style="background-color:lightpink;">col2</div>
+    <div style="background-color:lightblue;">col3</div>
+    <div style="background-color:lightpink;">col4</div>
+    <div style="background-color:lightblue;">col5</div>
+    <div style="background-color:lightpink;">col6</div>
+    <div style="background-color:lightblue;">col7</div>
+    <div style="background-color:lightpink;">col8</div>
+  </div>
+  
+
+  <div style="
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    row-gap: 20px;
+    column-gap: 30px;">
+
+    <div class="sixth" style="display:inline-block;">
+     <div class="image">
+      <img class="f9" src="../images/greeny.jpg"></div>
+      <div class="info">
+        <div class="name">
+          <h3 style="margin-left:15px;margin-top:-28px;">Bhumi Bhardwaj</h3>
+        </div>
+        <div class="small-grid">
+          <div class="profile-picture">
+            <img class="pic" src="../images/yellowy.jpg">
+          </div>
+          
+          <div class="frd-stat"><p class="frd-stat">2 mutual friends</p></div>
+        </div>
+        <div><button class="f9-i"> Add Friend</button></div>
+      </div>
+   </div>
+
+    <div class="seventhth" style="display:inline-block;">
+     <div class="image">
+      <img class="f9" src="../images/pinky.jpg"></div>
+      <div class="info">
+        <div class="name">
+          <h3 style="margin-left:6px;margin-top:-28px;">Prachi Bhardwaj</h3>
+        </div>
+        <div class="small-grid">
+          <div class="profile-picture">
+            <img class="pic" src="../images/yellowy.jpg">
+          </div>
+          
+          <div class="frd-stat"><p style="color:rgb(121, 121, 121);margin-top:0px; margin-left:6px;">20+ mutual friends</p></div>
+        </div>
+        <div><button class="f9-i"> Add Friend</button></div>
+      </div>
+  </div>
+
+
+  <div class="eighth" style="display:inline-block;">
+     <div class="image">
+      <img class="f9" src="../images/bluy.jpg"></div>
+      <div class="info">
+        <div class="name">
+          <h3 style="margin-left:6px;margin-top:-28px;">Mansi Bhardwaj</h3>
+        </div>
+        <div class="small-grid">
+          <div class="profile-picture">
+            <img class="pic" src="../images/yellowy.jpg">
+          </div>
+          
+          <div class="frd-stat"><p style="color:rgb(121, 121, 121);margin-top:0px; margin-left:6px;">12 mutual friends</p></div>
+        </div>
+        <div><button class="f9-i"> Add Friend</button></div>
+      </div>
+  </div>
+  </div>
+  
+
+</body>
+</html>

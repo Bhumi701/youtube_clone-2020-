@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .one{
+      height:30px;
+      display:flex;
+      justify-content:space-between;
+      flex-direction:row;
+      align-items: center;
+      padding: 6px 12px;
+    }
+    .button {
+      width:40px;
+      border-radius:20px;
+      border-style:none;
+      background-color:rgb(34, 9, 218);
+      color:white;
+      font-weight:bold;
+      padding:3px 10px;
+
+    }
+
+    .two {
+      height:40px;
+      display:flex;
+      justify-content:space-between;
+      flex-direction:row;
+      align-items:flex-start;
+      padding: 6px 12px;
+    }
+
+        p {
+      font-family: Arial;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .row {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin-bottom: 20px;
+      margin-top:30px;
+      
+    }
+
+    .profile-picture {
+      height: 50px;
+      width: 50px;
+      object-fit: cover;
+      border-radius: 25px;
+      margin-right: 15px;
+    }
+
+    .info {
+      width: 200px;
+    }
+
+    .name {
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+
+    .handle {
+      color: rgb(150, 150, 150);
+      margin-bottom: 5px;
+    }
+
+    .category {
+      color: rgb(150, 150, 150);
+      font-size: 14px;
+    }
+
+    .follow-button {
+      background-color: rgb(29, 155, 240);
+      color: white;
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-left: 15px;
+      padding-right: 15px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .search{
+      width: 500px;
+      border-radius:25px;
+      padding-left:15px;
+      padding-top:10px;
+      padding-bottom:10px;
+      border:none;
+      background-color:white;
+      color:rgb(51, 27, 92);
+      margin-top:12px;
+      margin-bottom:12px;
+      
+    }
+
+    .download {
+      border-width:1px;
+      border-color:white;
+      font-size:18px;
+      font-weight:normal;
+      color:white;
+      padding:8px 16px;
+      background-color:rgb(80, 33, 142);
+      margin-top: 12px;
+      margin-left:60px;
+      border-style:solid;
+    }
+  </style>
+</head>
+<body style="padding-bottom:1000px;">
+  <div style="
+  display:flex;
+  flex-direction:row; ">
+    <div style="background-color:lightblue;width:200px;">200px</div>
+    <div style="background-color:lightpink;width:75px;">75px</div>
+  </div>
+
+  <div style="
+  display:flex;
+  flex-direction:row; 
+  margin-top:30px;">
+    <div style="background-color:lightblue;width:200px;">200px</div>
+    <div style="background-color:lightpink;flex:1;">75px</div>
+    <div style="background-color:lightblue;width:75px;">200px</div>
+   </div>
+
+   <div style="
+  display:flex;
+  flex-direction:row; 
+  margin-top:30px;
+  
+  justify-content: space-between;">
+    <div style="background-color:lightblue;width:100px;">100px</div>
+    <div style="background-color:lightblue;width:100px;">100px</div>
+    <div style="background-color:lightblue;width:100px;">100px</div>
+    <div style="background-color:lightblue;width:100px;">100px</div>
+   </div>
+
+<div style="
+  display:flex;
+  flex-direction:row; 
+  margin-top:30px;
+  height:50px;
+  justify-content:space-between;
+  border-width:1 px;
+  border-style: solid;
+  align-items:center;
+  border-color:gray;">
+    <div style="background-color:lightpink;">item 1</div>
+    <div style="background-color:lightpink;">item 2</div>
+  </div>
+
+
+  <div style="
+  border-width: 1px;
+  border-style: solid;
+  border-color:rgb(200,200,200);
+  margin-top:30px;
+  width: 300px;
+  border-radius: 6px;">
+    <div class="one">
+      <div><p>Home</p></div>  
+      <div class="button">14</div>
+    </div>
+    <div class="one">
+      <div>Notifications</div>  
+      <div class="button">3</div>
+    </div>
+    <div class="one">
+      <div>Messages</div>
+      <div class="button">5</div>
+    </div>
+</div>
+
+
+<div class="row">
+      <img class="profile-picture" src="../images/pinky.jpg">
+      <div class="info">
+        <p class="name">oliver</p>
+        <p class="handle">the cat</p>
+        <p class="category">Popular</p>
+      </div>
+      <button class="follow-button">Follow</button>
+    </div>
+
+    <div class="row">
+      <img class="profile-picture" src="../images/bluy.jpg">
+      <div class="info">
+        <p class="name">Mimi</p>
+        <p class="handle">Sleepy Cat</p>
+        <p class="category">Popular</p>
+      </div>
+      <button class="follow-button">Follow</button>
+    </div>
+
+    <div class="row">
+      <img class="profile-picture" src="../images/yellowy.jpg">
+      <div class="info">
+        <p class="name">Rose</p>
+        <p class="handle">Happy Bulldog</p>
+        <p class="category">Popular</p>
+      </div>
+      <button class="follow-button">Follow</button>
+    </div>
+
+
+
+<div style="
+display:grid;
+grid-template-columns : 100px 1fr 200px;
+height: 60px;
+width:800px;
+background-color:rgb(80, 33, 142);
+border:none;
+margin-top:30px;
+">
+  <div style="color:white;font-size:18px;font-weight:bold; margin-left:12px;
+  margin-top:18px;margin-bottom:18px;"> Home</div>
+  <div class="search-bar">
+    <input type="text" class="search" placeholder="Search">
+  </div>
+  <div>
+    <button class="download">Download</button>
+  </div>
+
+
+
+</div>
+</body>
+</html>

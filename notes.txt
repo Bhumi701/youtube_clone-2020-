@@ -1,0 +1,57 @@
+_blank = new tab
+round-box = min(height,width)//2
+rgb(08,117,125);
+hover: button pe ghumna ya roaming karna
+active mtlb button click karna 
+opacity = 0 to 1 fade in, 1 to 0 fade out
+transititon : opacity 2s; how smoothly change btw buttons hover vs clicking phase with time 
+box-shadow: horizontal vertical blur color/rgba , a = opacity
+height, width fix kar dete h h,w of that box so if you put more content in it it will overflow toh padding use kar te hai box ke andar taki whatever quantity of content , can't overflow it perfectly assign in it. button will resize with its text
+padding : top right bottom left
+by default browser === it aligns text horizontally , so we can change it with = vertical-aligh:top
+middle dot = &#183;
+button ko center ===>display:block; margin: 0 auto;
+object-fit: fill;
+object-position: center;
+block-element = takes up entire 
+inline-block element = only takes up as much space as needed, ex- img element,input
+inline-element = appear within a line of text
+div = division === just a box,can contain any other element, also called container
+nested layputs=== vertical layout _-= and horizontal layout |||
+grid-template-columns: 100px 100px; = no of col = no of values with the width size of the box 
+  grid-template-columns: 100px 1fr; === 1fr means free space means it will takeup entire remaining space;
+grid-template-columns: 100px 1fr 2fr; mtlb total remaining space ka 1fr = 2 wale ko or 2fr = 3 wale ko = ka hisaa or ilaka 
+flexbox is similar to css grid & it is more flexible to it.
+flex: 1 ===~~~ 1fr
+flex:2 === twice of flex1
+Grid === rigid layout
+flexbox = flexible layout 
+justify-content: left mtlb left se shuru hogi uski body aisi hi right or center h /// basically how the position is lying horizontally
+align-item:stretch === puri jagah mein fail jana vertical space
+align-item : start / end / center --- at positions but size utna hi rhega jitna h
+content-size ke liye flexbox use
+nested layputs === can use grid or flex
+flex-shrink:0; = don't shrink
+width: 0; = shrink;
+css position helps navbar at the top as it is and sidebar at remain as it is .
+position = static , default value;
+position : fixed , means as it remain unchanged/ stick an element with its pos when we scroll
+top: top edgee of the browser window
+left: left edge of the browser window
+same = bottom, right
+if top = bottom = 5px  then it will stretch the element to meet this condition
+if u want to resize the element then use top,bottom,left,right and if don't want then use height, width
+fixed=placed in the browser window, which doesn't move when we scroll
+absolute = placed on the page, which moves when we scroll 
+z-index: determines which elements appear front or behind; more value=8,1,... = front and less value=7,0(default)
+position:Absolute; inside position:relative; timestamp in utube videos;
+relative inside position = notifications
+.sidebar-link img=means all targetting all img inside sidebar-link
+responsive site ke liye === media query
+border-width:1px;
+border-style:solid;
+border-color:rgb(192,192,192);   ==== border: 1px solid rgb(0,0,0);
+inheritance in video-grid text-dedoration:underline = all underline, basically it passs all the inner element this property == works on text properties
+and some properties are unaffected like border, padding, margin
+body ke styles ki properties inherited ho jayegi
+semantic element === <header></header>, <nav></nav> = same as div have meaning to screen readers
